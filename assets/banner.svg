@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 440" role="img" aria-label="strings-sheet-mcp: manage your app's translations in Google Sheets by asking Claude">
+<defs><clipPath id="c"><rect width="1280" height="440" rx="20"/></clipPath></defs><g clip-path="url(#c)">
+<rect width="1280" height="440" fill="#0F5132"/>
+<rect x="520" y="52" width="760" height="440" fill="#fff"/>
+<rect x="520" y="52" width="760" height="40" fill="#E6EFE9"/>
+<text x="620" y="78" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" fill="#4B6355">A</text>
+<text x="776" y="78" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" fill="#4B6355">B</text>
+<text x="936" y="78" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" fill="#4B6355">C</text>
+<text x="1068" y="78" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" fill="#4B6355">D</text>
+<text x="1208" y="78" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" fill="#4B6355">I</text>
+<rect x="520" y="92" width="40" height="440" fill="#E6EFE9"/>
+<text x="540" y="126" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" fill="#4B6355">1</text>
+<path d="M520 92H1280" stroke="#CFDDD4"/>
+<text x="692" y="127" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#1D2B23">Key</text>
+<text x="884" y="127" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#1D2B23">English</text>
+<text x="1012" y="127" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#1D2B23">German</text>
+<text x="1148" y="127" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#1D2B23">Turkish</text>
+<text x="540" y="182" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" fill="#4B6355">2</text>
+<rect x="560" y="148" width="720" height="56" fill="#F3F8F5"/>
+<path d="M520 148H1280" stroke="#CFDDD4"/>
+<text x="572" y="183" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#0F7A45">// Main Menu</text>
+<text x="540" y="238" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" fill="#4B6355">3</text>
+<path d="M520 204H1280" stroke="#CFDDD4"/>
+<text x="692" y="239" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="400" fill="#4B6355">nav_play</text>
+<text x="884" y="239" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="400" fill="#1D2B23">Play</text>
+<text x="1012" y="239" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="400" fill="#1D2B23">Spielen</text>
+<text x="1148" y="239" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="400" fill="#1D2B23">Oyna</text>
+<text x="540" y="294" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" fill="#4B6355">4</text>
+<path d="M520 260H1280" stroke="#CFDDD4"/>
+<text x="692" y="295" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="400" fill="#4B6355">nav_profile</text>
+<text x="884" y="295" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="400" fill="#1D2B23">Profile</text>
+<text x="1012" y="295" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="400" fill="#1D2B23">Profil</text>
+<text x="1148" y="295" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="400" fill="#1D2B23">Profil</text>
+<text x="540" y="350" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" fill="#4B6355">5</text>
+<path d="M520 316H1280" stroke="#CFDDD4"/>
+<text x="692" y="351" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="400" fill="#4B6355">nav_shop</text>
+<text x="884" y="351" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="400" fill="#1D2B23">Shop</text>
+<text x="1012" y="351" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="400" fill="#1D2B23">Geschäft</text>
+<text x="1148" y="351" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="400" fill="#1D2B23">Mağaza</text>
+<text x="540" y="406" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" fill="#4B6355">6</text>
+<path d="M520 372H1280" stroke="#CFDDD4"/>
+<text x="692" y="407" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="400" fill="#4B6355">general_confirm</text>
+<text x="884" y="407" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="400" fill="#1D2B23">Confirm</text>
+<text x="1012" y="407" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="400" fill="#1D2B23">Bestätigen</text>
+<text x="1148" y="407" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="400" fill="#1D2B23">Onayla</text>
+<text x="540" y="462" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" fill="#4B6355">7</text>
+<path d="M520 428H1280" stroke="#CFDDD4"/>
+<path d="M560 52V440" stroke="#CFDDD4"/>
+<path d="M680 52V440" stroke="#CFDDD4"/>
+<path d="M872 52V440" stroke="#CFDDD4"/>
+<path d="M1000 52V440" stroke="#CFDDD4"/>
+<path d="M1136 52V440" stroke="#CFDDD4"/>
+<rect x="1136" y="372" width="141" height="56" fill="none" stroke="#12A150" stroke-width="3"/><rect x="1271" y="423" width="9" height="9" fill="#12A150" stroke="#fff" stroke-width="1.5"/>
+<text x="56" y="182" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="46" font-weight="700" fill="#fff" letter-spacing="-.8">strings-sheet-mcp</text>
+<text x="56" y="232" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="23" fill="#CFE8D9">Your app’s translations live in</text>
+<text x="56" y="264" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="23" fill="#CFE8D9">Google Sheets. Claude edits them.</text>
+<rect x="56" y="304" width="408" height="52" rx="10" fill="#0A3B24"/>
+<text x="76" y="337" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" fill="#fff"><tspan fill="#5FD694">&gt;</tspan> Change “Confirm” in Turkish</text>
+</g></svg>
