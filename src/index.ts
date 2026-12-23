@@ -21,6 +21,24 @@ const LANGUAGES = [
   "Italian",
   "Portuguese",
   "Turkish",
+  "Polish",
+  "Swedish",
+  "Arabic",
+  "Finnish",
+  "Croatian",
+  "Hungarian",
+  "Macedonian",
+  "Romanian",
+  "Slovene",
+  "Malay",
+  "Chinese (Traditional)",
+  "Chinese (Simplified)",
+  "Japanese",
+  "Korean",
+  "Thai",
+  "Indonesian",
+  "Filipino",
+  "Russian",
 ] as const;
 
 type Language = (typeof LANGUAGES)[number];
@@ -29,6 +47,16 @@ type Language = (typeof LANGUAGES)[number];
 const COL_FEATURE = 0; // Column A - feature/category headers
 const COL_KEY = 1; // Column B - string keys
 const COL_LANG_START = 2; // Column C onwards - translations
+
+function colIndexToLetter(colIdx: number): string {
+  let letter = "";
+  let idx = colIdx;
+  while (idx >= 0) {
+    letter = String.fromCharCode(65 + (idx % 26)) + letter;
+    idx = Math.floor(idx / 26) - 1;
+  }
+  return letter;
+}
 
 // --- Google Sheets Client ---
 
@@ -319,6 +347,24 @@ If the feature section doesn't exist, it will be created.`,
           italian: z.string().optional().describe("Italian translation"),
           portuguese: z.string().optional().describe("Portuguese translation"),
           turkish: z.string().optional().describe("Turkish translation"),
+          polish: z.string().optional().describe("Polish translation"),
+          swedish: z.string().optional().describe("Swedish translation"),
+          arabic: z.string().optional().describe("Arabic translation"),
+          finnish: z.string().optional().describe("Finnish translation"),
+          croatian: z.string().optional().describe("Croatian translation"),
+          hungarian: z.string().optional().describe("Hungarian translation"),
+          macedonian: z.string().optional().describe("Macedonian translation"),
+          romanian: z.string().optional().describe("Romanian translation"),
+          slovene: z.string().optional().describe("Slovene translation"),
+          malay: z.string().optional().describe("Malay translation"),
+          chinese_traditional: z.string().optional().describe("Chinese (Traditional) translation"),
+          chinese_simplified: z.string().optional().describe("Chinese (Simplified) translation"),
+          japanese: z.string().optional().describe("Japanese translation"),
+          korean: z.string().optional().describe("Korean translation"),
+          thai: z.string().optional().describe("Thai translation"),
+          indonesian: z.string().optional().describe("Indonesian translation"),
+          filipino: z.string().optional().describe("Filipino translation"),
+          russian: z.string().optional().describe("Russian translation"),
         })
       )
       .describe("Array of string entries to add"),
@@ -372,6 +418,24 @@ If the feature section doesn't exist, it will be created.`,
         entry.italian ?? "",
         entry.portuguese ?? "",
         entry.turkish ?? "",
+        entry.polish ?? "",
+        entry.swedish ?? "",
+        entry.arabic ?? "",
+        entry.finnish ?? "",
+        entry.croatian ?? "",
+        entry.hungarian ?? "",
+        entry.macedonian ?? "",
+        entry.romanian ?? "",
+        entry.slovene ?? "",
+        entry.malay ?? "",
+        entry.chinese_traditional ?? "",
+        entry.chinese_simplified ?? "",
+        entry.japanese ?? "",
+        entry.korean ?? "",
+        entry.thai ?? "",
+        entry.indonesian ?? "",
+        entry.filipino ?? "",
+        entry.russian ?? "",
       ];
       rowsToInsert.push(row);
     }
@@ -413,6 +477,24 @@ Only provided translations will be updated; others remain unchanged.`,
           italian: z.string().optional().describe("Italian translation"),
           portuguese: z.string().optional().describe("Portuguese translation"),
           turkish: z.string().optional().describe("Turkish translation"),
+          polish: z.string().optional().describe("Polish translation"),
+          swedish: z.string().optional().describe("Swedish translation"),
+          arabic: z.string().optional().describe("Arabic translation"),
+          finnish: z.string().optional().describe("Finnish translation"),
+          croatian: z.string().optional().describe("Croatian translation"),
+          hungarian: z.string().optional().describe("Hungarian translation"),
+          macedonian: z.string().optional().describe("Macedonian translation"),
+          romanian: z.string().optional().describe("Romanian translation"),
+          slovene: z.string().optional().describe("Slovene translation"),
+          malay: z.string().optional().describe("Malay translation"),
+          chinese_traditional: z.string().optional().describe("Chinese (Traditional) translation"),
+          chinese_simplified: z.string().optional().describe("Chinese (Simplified) translation"),
+          japanese: z.string().optional().describe("Japanese translation"),
+          korean: z.string().optional().describe("Korean translation"),
+          thai: z.string().optional().describe("Thai translation"),
+          indonesian: z.string().optional().describe("Indonesian translation"),
+          filipino: z.string().optional().describe("Filipino translation"),
+          russian: z.string().optional().describe("Russian translation"),
         })
       )
       .describe("Array of string entries to update"),
@@ -441,6 +523,24 @@ Only provided translations will be updated; others remain unchanged.`,
       italian: COL_LANG_START + 4,
       portuguese: COL_LANG_START + 5,
       turkish: COL_LANG_START + 6,
+      polish: COL_LANG_START + 7,
+      swedish: COL_LANG_START + 8,
+      arabic: COL_LANG_START + 9,
+      finnish: COL_LANG_START + 10,
+      croatian: COL_LANG_START + 11,
+      hungarian: COL_LANG_START + 12,
+      macedonian: COL_LANG_START + 13,
+      romanian: COL_LANG_START + 14,
+      slovene: COL_LANG_START + 15,
+      malay: COL_LANG_START + 16,
+      chinese_traditional: COL_LANG_START + 17,
+      chinese_simplified: COL_LANG_START + 18,
+      japanese: COL_LANG_START + 19,
+      korean: COL_LANG_START + 20,
+      thai: COL_LANG_START + 21,
+      indonesian: COL_LANG_START + 22,
+      filipino: COL_LANG_START + 23,
+      russian: COL_LANG_START + 24,
     };
 
     for (const entry of entries) {
@@ -455,7 +555,7 @@ Only provided translations will be updated; others remain unchanged.`,
       for (const [langField, colIdx] of Object.entries(langFieldMap)) {
         const value = entry[langField as keyof typeof entry];
         if (value !== undefined) {
-          const colLetter = String.fromCharCode(65 + colIdx); // A=65
+          const colLetter = colIndexToLetter(colIdx);
           updateRequests.push({
             range: `${SHEET_NAME}!${colLetter}${sheetRow}`,
             values: [[value]],
