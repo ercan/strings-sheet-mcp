@@ -108,6 +108,25 @@ async function getSheetData(): Promise<SheetData> {
   return { rows };
 }
 
+// Throws instead of guessing a tab, since callers insert and delete rows in it
+async function getSheetId(): Promise<number> {
+  const sheets = getSheetsClient();
+  const spreadsheet = await sheets.spreadsheets.get({
+    spreadsheetId: SPREADSHEET_ID,
+  });
+
+  const tabs = spreadsheet.data.sheets ?? [];
+  const sheetId = tabs.find((s) => s.properties?.title === SHEET_NAME)
+    ?.properties?.sheetId;
+  if (sheetId === undefined || sheetId === null) {
+    const titles = tabs.map((s) => `"${s.properties?.title}"`).join(", ");
+    throw new Error(
+      `Sheet tab "${SHEET_NAME}" not found. SHEET_NAME must match a tab name exactly. Available tabs: ${titles}`
+    );
+  }
+  return sheetId;
+}
+
 interface FeatureSection {
   name: string;
   headerRow: number; // 0-indexed row number
@@ -187,15 +206,7 @@ async function insertRows(
 ): Promise<void> {
   const sheets = getSheetsClient();
 
-  // Get spreadsheet to find sheetId
-  const spreadsheet = await sheets.spreadsheets.get({
-    spreadsheetId: SPREADSHEET_ID,
-  });
-
-  const sheet = spreadsheet.data.sheets?.find(
-    (s) => s.properties?.title === SHEET_NAME
-  );
-  const sheetId = sheet?.properties?.sheetId ?? 0;
+  const sheetId = await getSheetId();
 
   // Insert empty rows first
   await sheets.spreadsheets.batchUpdate({
@@ -620,14 +631,7 @@ server.tool(
     const data = await getSheetData();
     const features = parseSheet(data);
 
-    // Get spreadsheet to find sheetId
-    const spreadsheet = await sheets.spreadsheets.get({
-      spreadsheetId: SPREADSHEET_ID,
-    });
-    const sheet = spreadsheet.data.sheets?.find(
-      (s) => s.properties?.title === SHEET_NAME
-    );
-    const sheetId = sheet?.properties?.sheetId ?? 0;
+    const sheetId = await getSheetId();
 
     // Build key-to-row map
     const keyRowMap = new Map<string, number>();
@@ -640,7 +644,9 @@ server.tool(
     const notFound: string[] = [];
     const rowsToDelete: number[] = [];
 
-    for (const key of keys) {
+    // A repeated key would delete the row below it as well
+    const uniqueKeys = [...new Set(keys)];
+    for (const key of uniqueKeys) {
       const row = keyRowMap.get(key);
       if (row === undefined) {
         notFound.push(key);
@@ -680,7 +686,7 @@ server.tool(
       requestBody: { requests },
     });
 
-    const deleted = keys.filter((k) => !notFound.includes(k));
+    const deleted = uniqueKeys.filter((k) => !notFound.includes(k));
     let message = `Successfully deleted ${deleted.length} string(s): ${deleted.join(", ")}`;
     if (notFound.length > 0) {
       message += `\n\nWarning: Keys not found (skipped): ${notFound.join(", ")}`;
