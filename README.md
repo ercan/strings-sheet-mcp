@@ -7,6 +7,7 @@
   <img src="https://img.shields.io/badge/TypeScript-5-0F7A45" alt="TypeScript 5">
   <img src="https://img.shields.io/badge/MCP-stdio-0F7A45" alt="MCP over stdio">
   <img src="https://img.shields.io/badge/languages-25-0F7A45" alt="25 languages">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0F7A45" alt="MIT license"></a>
 </p>
 
 <p align="center">
@@ -174,3 +175,7 @@ npm run build   # compile once to dist/
 ```
 
 The whole server is in [`src/index.ts`](src/index.ts), built on the [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk) and the [Google APIs client](https://github.com/googleapis/google-api-nodejs-client).
+
+## License
+
+[MIT](LICENSE). Use it, change it and share it freely. Issues and pull requests are welcome.

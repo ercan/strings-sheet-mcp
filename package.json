@@ -2,6 +2,7 @@
   "name": "strings-sheet-mcp",
   "version": "1.0.0",
   "description": "MCP server for managing localization strings in Google Sheets",
+  "license": "MIT",
   "type": "module",
   "main": "dist/index.js",
   "scripts": {
