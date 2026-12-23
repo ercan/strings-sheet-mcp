@@ -4,16 +4,46 @@ MCP server for managing localization strings in Google Sheets. Designed for use 
 
 ## Sheet Structure
 
-| Column A | Column B | Column C | Column D | Column E | Column F | Column G | Column H | Column I |
-|----------|----------|----------|----------|----------|----------|----------|----------|----------|
-| Feature header | Key | English | German | French | Spanish | Italian | Portuguese | Turkish |
+| Column | Content |
+|--------|---------|
+| A | Feature header |
+| B | Key |
+| C | English |
+| D | German |
+| E | French |
+| F | Spanish |
+| G | Italian |
+| H | Portuguese |
+| I | Turkish |
+| J | Polish |
+| K | Swedish |
+| L | Arabic |
+| M | Finnish |
+| N | Croatian |
+| O | Hungarian |
+| P | Macedonian |
+| Q | Romanian |
+| R | Slovene |
+| S | Malay |
+| T | Chinese (Traditional) |
+| U | Chinese (Simplified) |
+| V | Japanese |
+| W | Korean |
+| X | Thai |
+| Y | Indonesian |
+| Z | Filipino |
+| AA | Russian |
+
+The language columns must be in exactly this order.
 
 - **Row 1** is the header row (`Key`, `English`, `German`, etc.) — **never modify or delete it**
 - **Column A** contains feature/category headers (e.g., `// MainMenu`, `// General`, `Login`)
 - **Column B** contains string keys (e.g., `login_screen_title`)
-- **Columns C–I** contain translations per language
+- **Columns C–AA** contain translations per language
 
 ### Sample
+
+Only the first 7 of the 25 language columns are shown.
 
 | A | B | C | D | E | F | G | H | I |
 |---|---|---|---|---|---|---|---|---|

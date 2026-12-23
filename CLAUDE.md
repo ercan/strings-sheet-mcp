@@ -77,9 +77,9 @@ The compiled entry point is `dist/index.js`.
 
 ## Sheet Structure
 
-| Column A | Column B | Columns C-I |
+| Column A | Column B | Columns C-AA |
 |----------|----------|-------------|
-| Feature header (e.g. `// Profile`) | String key | Translations (English, German, French, Spanish, Italian, Portuguese, Turkish) |
+| Feature header (e.g. `// Profile`) | String key | Translations, in this order: English, German, French, Spanish, Italian, Portuguese, Turkish, Polish, Swedish, Arabic, Finnish, Croatian, Hungarian, Macedonian, Romanian, Slovene, Malay, Chinese (Traditional), Chinese (Simplified), Japanese, Korean, Thai, Indonesian, Filipino, Russian |
 
 - Row 1 is the header row — never modify it
 - New features go at the bottom of the sheet
